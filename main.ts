@@ -36,4 +36,7 @@ for (const post of posts) {
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(postsPath, join(outDir, "POSTS.json"));
+for (const post of posts) {
+  console.log(`quote post: ${post}`);
+}
 console.log(`handed in ${posts.length} quote posts for the Boost X round`);
